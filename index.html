@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatiana - Model Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <button class="lang-btn active" data-lang="es">ES</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Tatiana</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-i18n="nav.home">Inicio</a></li>
+                <li><a href="#portfolio" class="nav-link" data-i18n="nav.portfolio">Portfolio</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre Mí</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Modelo Profesional</p>
+            <h1 class="hero-title">Tatiana</h1>
+            <p class="hero-description" data-i18n="hero.description">Editorial | Fashion | Commercial</p>
+            <p class="hero-location">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="display: inline-block; vertical-align: middle; margin-right: 8px;">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+                Tumaco, Colombia
+            </p>
+            <a href="#portfolio" class="cta-button" data-i18n="hero.cta">Ver Portfolio</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="portfolio.title">Portfolio</h2>
+                <p class="section-subtitle" data-i18n="portfolio.subtitle">Una selección de mi trabajo más reciente</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="editorial">
+                    <div class="gallery-image">
+                        <img src="media/img/imagen1.jpeg" alt="Portfolio Image 1">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3 data-i18n="gallery.item1.title">Editorial Fashion</h3>
+                                <p data-i18n="gallery.item1.subtitle">Vogue Collection 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="fashion">
+                    <div class="gallery-image">
+                        <img src="media/img/imagen2.jpeg" alt="Portfolio Image 2">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3 data-i18n="gallery.item2.title">High Fashion</h3>
+                                <p data-i18n="gallery.item2.subtitle">Spring Collection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial">
+                    <div class="gallery-image">
+                        <img src="media/img/imagen3.jpeg" alt="Portfolio Image 3">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3 data-i18n="gallery.item3.title">Commercial</h3>
+                                <p data-i18n="gallery.item3.subtitle">Beauty Campaign</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="editorial">
+                    <div class="gallery-image">
+                        <img src="media/img/imagen4.jpeg" alt="Portfolio Image 4">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3 data-i18n="gallery.item4.title">Editorial Portrait</h3>
+                                <p data-i18n="gallery.item4.subtitle">Elle Magazine</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="fashion">
+                    <div class="gallery-image">
+                        <img src="media/img/imagen5.jpeg" alt="Portfolio Image 5">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3 data-i18n="gallery.item5.title">Runway</h3>
+                                <p data-i18n="gallery.item5.subtitle">Fashion Week 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="commercial">
+                    <div class="gallery-image">
+                        <img src="media/img/imagen6.jpeg" alt="Portfolio Image 6">
+                        <div class="gallery-overlay">
+                            <div class="overlay-content">
+                                <h3 data-i18n="gallery.item6.title">Lifestyle</h3>
+                                <p data-i18n="gallery.item6.subtitle">Brand Ambassador</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title" data-i18n="about.title">Sobre Mí</h2>
+                    <p data-i18n="about.bio1">Soy Tatiana, modelo profesional con base Tumaco, Colombia. Mi pasión por el arte y la expresión visual me ha llevado a trabajar en diversos proyectos de moda y publicidad.</p>
+                    <p data-i18n="about.bio2">Especializada en moda editorial, comercial y pasarela, me destaco por mi versatilidad y profesionalismo en cada proyecto. Con 22 años, traigo frescura y dedicación a cada sesión fotográfica.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>22</h3>
+                            <p data-i18n="about.stats.age">Años</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>165</h3>
+                            <p data-i18n="about.stats.height">cm de altura</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p data-i18n="about.stats.dedication">Dedicación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-details">
+                    <h3 data-i18n="about.details.title">Profile Details</h3>
+                    <ul class="details-list">
+                        <li>
+                            <strong data-i18n="about.details.height">Altura:</strong>
+                            <span>165 cm</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.weight">Peso:</strong>
+                            <span>52 kg</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.chest">Busto:</strong>
+                            <span>84 cm</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.waist">Cintura:</strong>
+                            <span>65 cm</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.hips">Cadera:</strong>
+                            <span>70 cm</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.dress">Talla vestido:</strong>
+                            <span>34 EU</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.shoe">Calzado:</strong>
+                            <span>36</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.hair">Cabello:</strong>
+                            <span data-i18n="about.details.hairColor">Rubio</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.eyes">Ojos:</strong>
+                            <span data-i18n="about.details.eyeColor">Castaño Claro</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.skin">Piel:</strong>
+                            <span data-i18n="about.details.skinColor">Clara</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.tattoo">Tatuajes:</strong>
+                            <span data-i18n="about.details.tattooValue">No</span>
+                        </li>
+                        <li>
+                            <strong data-i18n="about.details.piercing">Piercings:</strong>
+                            <span data-i18n="about.details.piercingValue">No</span>
+                        </li>
+                    </ul>
+
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn" data-i18n="about.details.compCard">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+                            </svg>
+                            Download Comp Card
+                        </a>
+                        <a href="#" class="download-btn" data-i18n="about.details.portfolio">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+                            </svg>
+                            Download Portfolio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">¿Interesado en trabajar juntos?</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3 data-i18n="contact.email">Email</h3>
+                        <a href="mailto:tatiana.model@email.com">tdelosriosr2@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact.phone">Teléfono</h3>
+                        <a href="tel:+54123456789">+57 317 2878740</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact.age">Edad</h3>
+                        <p>22 <span data-i18n="contact.years">años</span></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="contact.location">Ubicación</h3>
+                        <p>Tumaco, Colombia</p>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/hasnamadeleine/" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Tatiana. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption"></div>
+        <button class="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next">&#10095;</button>
+    </div>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
